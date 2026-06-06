@@ -1,0 +1,7 @@
+GROUP,PACKAGE,CLASS,INSTRUCTION_MISSED,INSTRUCTION_COVERED,BRANCH_MISSED,BRANCH_COVERED,LINE_MISSED,LINE_COVERED,COMPLEXITY_MISSED,COMPLEXITY_COVERED,METHOD_MISSED,METHOD_COVERED
+exercise_05,com.re.exercise_05,Exercise05Application,5,3,0,0,2,1,1,1,1,1
+exercise_05,com.re.exercise_05.model,Product,159,51,37,1,0,7,22,11,3,11
+exercise_05,com.re.exercise_05.controller,ProductController,6,25,0,0,1,6,1,4,1,4
+exercise_05,com.re.exercise_05.service,ProductService,0,63,0,0,0,14,0,7,0,7
+exercise_05,com.re.exercise_05.exception,GlobalExceptionHandler,16,18,0,0,3,4,1,2,1,2
+exercise_05,com.re.exercise_05.exception,ProductNotFoundException,0,4,0,0,0,2,0,1,0,1

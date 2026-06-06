@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.re.exercise_05.controller.ProductControllerTest
+-------------------------------------------------------------------------------
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 6.294 s -- in com.re.exercise_05.controller.ProductControllerTest
